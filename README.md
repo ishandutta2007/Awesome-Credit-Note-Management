@@ -42,65 +42,22 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global accounts receivable (AR) automation, billing, and invoicing software market is valued at approximately **$3.2 billion to $4.8 billion**, growing at a **10%–15.8% CAGR** driven by e-invoicing mandates, working capital optimization, and AI-assisted payment reconciliation. The sector exhibits **moderate concentration at the enterprise tier**—where ERP incumbents and large billing platforms capture ~35%–42% of revenue—while remaining **heavily fragmented across mid-market, SMB, and regional compliance niches** rather than a winner-take-all market.
 
-- **[Xero Credit Notes](https://xero.com)**  
-
-  Cloud accounting platform featuring streamlined customer and supplier credit note creation, partial invoice allocation, cash refunds, and automated VAT/GST tax reversal.
-
-
-
-- **[Intuit QuickBooks Online](https://intuit.com)**  
-
-  Small-business cloud accounting suite supporting customer credit memos, delayed credits, automatic invoice application, and general ledger audit trails.
-
-
-
-- **[Stripe Billing](https://stripe.com)**  
-
-  Developer-first recurring billing engine offering finalized invoice credit notes, subscription proration credits, customer credit balances, and automated refund webhooks.
-
-
-
-- **[Chargebee](https://chargebee.com)**  
-
-  Subscription management and recurring billing platform supporting refundable and adjustable credit notes, promotional credits, and automated revenue recognition adjustments.
-
-
-
-- **[Zuora](https://zuora.com)**  
-
-  Enterprise monetization and subscription billing cloud handling complex multi-entity credit memos, usage rating adjustments, and ASC 606 / IFRS 15 revenue reversals.
-
-
-
-- **[Zoho Books](https://zoho.com)**  
-
-  End-to-end cloud accounting platform with native GST/VAT-compliant credit notes, e-invoice credit memo generation, and customer credit balance tracking.
-
-
-
-- **[FreshBooks](https://freshbooks.com)**  
-
-  Invoicing and accounting software for service businesses enabling instant client credit creation, overpayment credits, and one-click application to future invoices.
-
-
-
-- **[Recurly](https://recurly.com)**  
-
-  Subscription management and billing platform providing automated proration credits, item-level credit invoices, and multi-gateway refund reconciliation.
-
-
-
-- **[Maxio](https://maxio.com)**  
-
-  B2B SaaS billing and financial operations platform supporting contract modification credits, credit memos, and GAAP-compliant deferred revenue adjustments.
-
-
-
-- **[Wave](https://waveapps.com)**  
-
-  Cloud accounting and invoicing platform for freelancers and micro-businesses supporting invoice adjustments, partial refunds, and double-entry ledger reconciliation.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Intuit QuickBooks Online](https://intuit.com)** | Small-business cloud accounting suite supporting customer credit memos, delayed credits, automatic invoice application, and general ledger audit trails. | Starts at $38/mo (Simple Start: 1 user + 2 accountant users, 250 chart of accounts). | 30-day free trial with full feature access (or introductory promotional discount). | ~$21.4B+ annual revenue (~$74B market cap) |
+| **[Stripe Billing](https://stripe.com)** | Developer-first recurring billing engine offering finalized invoice credit notes, subscription proration credits, customer credit balances, and automated refund webhooks. | 0.7% of billing volume + standard processing (2.9% + $0.30/card). | No monthly platform fee; supports end-customer free trials up to 730 days (2 years). | ~$6.8B annual revenue ($159B valuation) |
+| **[Zoho Books](https://zoho.com)** | End-to-end cloud accounting platform with native GST/VAT-compliant credit notes, e-invoice credit memo generation, and customer credit balance tracking. | Starts at $20/mo ($15/mo billed annually) for Standard (3 users, 5,000 invoices/yr). | Forever-free plan for businesses under $50K annual revenue (1 user + 1 accountant, 1,000 invoices/yr); 14-day trial on paid plans. | ~$1.5B annual revenue (privately held) |
+| **[Xero Credit Notes](https://xero.com)** | Cloud accounting platform featuring streamlined customer and supplier credit note creation, partial invoice allocation, cash refunds, and automated VAT/GST tax reversal. | Starts at $27/mo (Early: 20 invoices/quotes, 5 bills, bank reconciliation). | 30-day free trial with full feature access (no permanent free tier). | ~$1.3B–$1.6B USD annual revenue (~$9B market cap) |
+| **[Zuora](https://zuora.com)** | Enterprise monetization and subscription billing cloud handling complex multi-entity credit memos, usage rating adjustments, and ASC 606 / IFRS 15 revenue reversals. | Quote-based enterprise pricing (Growth, Scale, Enterprise editions; typically $50K+/yr). | Limited developer sandbox / evaluation trial available upon request via sales (no forever-free tier). | ~$450M–$460M annual revenue (~$1.7B–$1.9B valuation) |
+| **[Chargebee](https://chargebee.com)** | Subscription management and recurring billing platform supporting refundable and adjustable credit notes, promotional credits, and automated revenue recognition adjustments. | Starts at $599/mo billed annually ($7,188/yr) for Performance (up to $100K/mo billing, 0.75% overage). | Forever-free Starter plan up to $250K cumulative lifetime billing (~50K API calls/mo, 0.75% overage after). | ~$115M–$200M+ annual revenue ($3.5B valuation) |
+| **[Recurly](https://recurly.com)** | Subscription management and billing platform providing automated proration credits, item-level credit invoices, and multi-gateway refund reconciliation. | Starts at $249/mo + 0.9% of billing volume (first $40K/mo billing included). | 90-day free trial for exploring the platform software (no permanent free tier). | ~$55M–$83M ARR (~$400M–$580M valuation) |
+| **[FreshBooks](https://freshbooks.com)** | Invoicing and accounting software for service businesses enabling instant client credit creation, overpayment credits, and one-click application to future invoices. | Starts at $23/mo (Lite: up to 5 billable clients; +$11/mo per extra team member). | 30-day free trial with full feature access, no credit card required (no permanent free tier). | ~$55M–$78M annual revenue ($1B+ valuation) |
+| **[Maxio](https://maxio.com)** | B2B SaaS billing and financial operations platform supporting contract modification credits, credit memos, and GAAP-compliant deferred revenue adjustments. | Quote-based B2B SaaS pricing scaled by MRR tiers and RevRec/ERP modules (typically $599+/mo). | Guided sandbox and evaluation environment provided during sales cycle (no permanent free tier). | ~$50M annual revenue (PE-backed by Vista Equity Partners) |
+| **[Wave](https://waveapps.com)** | Cloud accounting and invoicing platform for freelancers and micro-businesses supporting invoice adjustments, partial refunds, and double-entry ledger reconciliation. | Starts at $19/mo ($190/yr) for Pro (adds auto bank feeds, receipt scanning, accountant access). | Forever-free Starter plan for unlimited invoicing and manual bookkeeping (pay-as-you-go 2.9% + $0.60 card processing). | Undisclosed revenue (acquired by H&R Block for ~$405M) |
 
 
 
